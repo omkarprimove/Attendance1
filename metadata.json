@@ -1,0 +1,7 @@
+{
+  "name": "Attendify - Smart Attendance Pro",
+  "description": "A comprehensive attendance management application for check-ins, leave tracking, and salary insights with AI-powered summaries.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
